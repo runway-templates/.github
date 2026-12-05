@@ -16,5 +16,5 @@ jobs:
       - uses: actions/setup-go@v7
         with:
           go-version: stable
-      - uses: astral-sh/setup-uv@v10.4.0
+      - uses: astral-sh/setup-uv@v10.4.2
       - run: make lint
